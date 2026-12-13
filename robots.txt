@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://this-is-not-a-brand.art/sitemap.xml
